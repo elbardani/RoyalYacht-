@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#163a5e" />
+      <stop offset="1" stop-color="#4b7ba1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)" />
+  <circle cx="600" cy="360" r="210" fill="#d4b978" opacity="0.15" />
+  <g transform="translate(340 240)">
+    <circle cx="260" cy="180" r="160" fill="#f8f0d4" stroke="#ffffff" stroke-width="24" />
+    <circle cx="260" cy="180" r="90" fill="#0f3050" />
+    <path d="M260 20v120" stroke="#d4b978" stroke-width="24" />
+    <path d="M260 340v120" stroke="#d4b978" stroke-width="24" />
+    <path d="M120 180h120" stroke="#d4b978" stroke-width="24" />
+    <path d="M380 180h120" stroke="#d4b978" stroke-width="24" />
+    <path d="M150 100l80 80" stroke="#d4b978" stroke-width="24" />
+    <path d="M410 100l-80 80" stroke="#d4b978" stroke-width="24" />
+    <path d="M150 260l80-80" stroke="#d4b978" stroke-width="24" />
+    <path d="M410 260l-80-80" stroke="#d4b978" stroke-width="24" />
+  </g>
+  <rect x="520" y="520" width="160" height="60" rx="20" fill="#ffffff" opacity="0.6" />
+  <rect x="520" y="610" width="160" height="70" rx="35" fill="#ffffff" opacity="0.2" />
+</svg>
